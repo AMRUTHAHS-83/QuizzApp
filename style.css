@@ -1,0 +1,110 @@
+body{
+	background: #001e5d;
+}
+.quizzapp
+{
+	
+	background:#fff;
+	padding: 40px;
+	width: 90%;
+	max-width: 650px;
+   margin: 100px auto 0;
+   border-radius: 15px;
+
+   
+}
+h1{
+	font-size: 30px;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	color: #001e5d;
+	border-bottom: 1px solid #001e5d;
+	padding: 10px;
+}
+.quizzapp{
+	padding: 20px 0;
+}
+h2{
+	font-size: 25px;
+	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+	padding: 10px;
+	margin-left: 15px;
+	color: #001e5d;
+}
+.btn
+{
+	display: flex;
+	border-radius: 5px;
+	width: 100%;
+	padding: 10px;
+	max-width: 600px;
+	margin: 10px auto  ;
+	/*opacity: 0.8;*/
+	color: #222;
+	background: #fff;
+	font-weight:450;
+	text-align: left;
+	cursor: pointer;
+	border: 1px solid #222;
+	transition: all 0.3s;
+}
+.btn:hover:not([disabled]){/*hover effect works unitl the button is disabled after it shows the right answer the hover effect is disabled*/
+	background: #222;
+	color: #fff;
+}
+.btn:focus{
+	outline: 3px solid #60a5fa;
+	outline-offset: 2px;
+}
+.btn:disabled
+{
+cursor: no-drop;/* after the button disabled cusror  shows no drop(it becomes red)*/
+}
+#next-btn
+{
+	background: #001e5d;
+	color: #fff;
+	font-size: 18px;
+	font-weight: 500;
+	width: 150px;
+	padding: 10px;
+	margin: 20px auto 0;
+	border-radius: 10px;
+	cursor: pointer;
+	display: none;
+}
+.correct
+{
+	background:#9aeabc;
+
+
+}
+.incorrect
+{
+	background:#ff9393;
+	
+}
+/* timer circle in top-right */
+.quizz{position: relative;}
+#timer{
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	width: 52px;
+	height: 52px;
+	border-radius: 50%;
+	border: 3px solid #059669; /* green */
+	background: #fff;
+	color: #059669;
+	font-weight: 700;
+	font-size: 14px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+	z-index: 1;
+	pointer-events: none;
+}
+#timer.danger{
+	border-color: #dc2626; /* red */
+	color: #dc2626;
+}
